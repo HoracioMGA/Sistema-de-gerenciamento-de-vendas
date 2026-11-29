@@ -11,3 +11,6 @@ Esse sistema tem como objetivo ter o controle de vendas e estoque.
 
 6. Cadastrar venda, listar venda, Atualizar venda, relatório e excluir venda.
 
+7. ![Funcionamento do sistema](funcionamento.png)
+8. 
+
